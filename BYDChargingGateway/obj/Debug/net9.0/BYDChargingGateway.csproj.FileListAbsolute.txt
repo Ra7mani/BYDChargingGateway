@@ -1,0 +1,86 @@
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\appsettings.json
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\BYDChargingGateway.staticwebassets.endpoints.json
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\BYDChargingGateway.exe
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\BYDChargingGateway.deps.json
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\BYDChargingGateway.runtimeconfig.json
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\BYDChargingGateway.dll
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\BYDChargingGateway.pdb
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\BYDChargingGateway.csproj.AssemblyReference.cache
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\BYDChargingGateway.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\BYDChargingGateway.AssemblyInfoInputs.cache
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\BYDChargingGateway.AssemblyInfo.cs
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\BYDChargingGateway.csproj.CoreCompileInputs.cache
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\BYDChargingGateway.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\BYDChargingGateway.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\scopedcss\bundle\BYDChargingGateway.styles.css
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\BYDCharg.5BB9FE25.Up2Date
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\BYDChargingGateway.dll
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\refint\BYDChargingGateway.dll
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\BYDChargingGateway.pdb
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\BYDChargingGateway.genruntimeconfig.cache
+C:\Users\vectus\source\repos\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\ref\BYDChargingGateway.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\BYDChargingGateway.csproj.AssemblyReference.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\BYDChargingGateway.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\BYDChargingGateway.AssemblyInfoInputs.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\BYDChargingGateway.AssemblyInfo.cs
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\BYDChargingGateway.csproj.CoreCompileInputs.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\BYDChargingGateway.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\BYDChargingGateway.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\BYDChargingGateway.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\refint\BYDChargingGateway.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\BYDChargingGateway.pdb
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\appsettings.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\BYDChargingGateway.staticwebassets.endpoints.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\BYDChargingGateway.exe
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\BYDChargingGateway.deps.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\BYDChargingGateway.runtimeconfig.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\BYDChargingGateway.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\BYDChargingGateway.pdb
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\scopedcss\bundle\BYDChargingGateway.styles.css
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\BYDCharg.5BB9FE25.Up2Date
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\BYDChargingGateway.genruntimeconfig.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\obj\Debug\net9.0\ref\BYDChargingGateway.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Microsoft.Extensions.Configuration.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Microsoft.Extensions.Diagnostics.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Microsoft.Extensions.Http.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Refit.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\BYDChargingGateway\BYDChargingGateway\bin\Debug\net9.0\Refit.HttpClientFactory.dll

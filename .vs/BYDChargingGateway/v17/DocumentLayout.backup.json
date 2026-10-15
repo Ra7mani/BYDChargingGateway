@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\BYDChargingGateway\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{19957712-735A-44FB-B82A-E403E2D56B6E}|BYDChargingGateway\\BYDChargingGateway.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\bydcharginggateway\\bydcharginggateway\\controllers\\cartegriseocrcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19957712-735A-44FB-B82A-E403E2D56B6E}|BYDChargingGateway\\BYDChargingGateway.csproj|solutionrelative:bydcharginggateway\\controllers\\cartegriseocrcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19957712-735A-44FB-B82A-E403E2D56B6E}|BYDChargingGateway\\BYDChargingGateway.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\bydcharginggateway\\bydcharginggateway\\clients\\cartegriseocr\\models\\ocrmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19957712-735A-44FB-B82A-E403E2D56B6E}|BYDChargingGateway\\BYDChargingGateway.csproj|solutionrelative:bydcharginggateway\\clients\\cartegriseocr\\models\\ocrmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19957712-735A-44FB-B82A-E403E2D56B6E}|BYDChargingGateway\\BYDChargingGateway.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\bydcharginggateway\\bydcharginggateway\\clients\\cartegriseocr\\icartegriseocrclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19957712-735A-44FB-B82A-E403E2D56B6E}|BYDChargingGateway\\BYDChargingGateway.csproj|solutionrelative:bydcharginggateway\\clients\\cartegriseocr\\icartegriseocrclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19957712-735A-44FB-B82A-E403E2D56B6E}|BYDChargingGateway\\BYDChargingGateway.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\bydcharginggateway\\bydcharginggateway\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{19957712-735A-44FB-B82A-E403E2D56B6E}|BYDChargingGateway\\BYDChargingGateway.csproj|solutionrelative:bydcharginggateway\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19957712-735A-44FB-B82A-E403E2D56B6E}|BYDChargingGateway\\BYDChargingGateway.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\bydcharginggateway\\bydcharginggateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19957712-735A-44FB-B82A-E403E2D56B6E}|BYDChargingGateway\\BYDChargingGateway.csproj|solutionrelative:bydcharginggateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19957712-735A-44FB-B82A-E403E2D56B6E}|BYDChargingGateway\\BYDChargingGateway.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\bydcharginggateway\\bydcharginggateway\\bydcharginggateway.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{19957712-735A-44FB-B82A-E403E2D56B6E}|BYDChargingGateway\\BYDChargingGateway.csproj|solutionrelative:bydcharginggateway\\bydcharginggateway.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19957712-735A-44FB-B82A-E403E2D56B6E}|BYDChargingGateway\\BYDChargingGateway.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\bydcharginggateway\\bydcharginggateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{19957712-735A-44FB-B82A-E403E2D56B6E}|BYDChargingGateway\\BYDChargingGateway.csproj|solutionrelative:bydcharginggateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 427,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OcrModels.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\BYDChargingGateway\\BYDChargingGateway\\Clients\\CarteGriseOCR\\Models\\OcrModels.cs",
+              "RelativeDocumentMoniker": "BYDChargingGateway\\Clients\\CarteGriseOCR\\Models\\OcrModels.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\BYDChargingGateway\\BYDChargingGateway\\Clients\\CarteGriseOCR\\Models\\OcrModels.cs",
+              "RelativeToolTip": "BYDChargingGateway\\Clients\\CarteGriseOCR\\Models\\OcrModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T18:28:54.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ICarteGriseOCRClient.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\BYDChargingGateway\\BYDChargingGateway\\Clients\\CarteGriseOCR\\ICarteGriseOCRClient.cs",
+              "RelativeDocumentMoniker": "BYDChargingGateway\\Clients\\CarteGriseOCR\\ICarteGriseOCRClient.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\BYDChargingGateway\\BYDChargingGateway\\Clients\\CarteGriseOCR\\ICarteGriseOCRClient.cs",
+              "RelativeToolTip": "BYDChargingGateway\\Clients\\CarteGriseOCR\\ICarteGriseOCRClient.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T18:28:49.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CarteGriseOCRController.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\BYDChargingGateway\\BYDChargingGateway\\Controllers\\CarteGriseOCRController.cs",
+              "RelativeDocumentMoniker": "BYDChargingGateway\\Controllers\\CarteGriseOCRController.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\BYDChargingGateway\\BYDChargingGateway\\Controllers\\CarteGriseOCRController.cs",
+              "RelativeToolTip": "BYDChargingGateway\\Controllers\\CarteGriseOCRController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T18:28:29.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BYDChargingGateway.csproj",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\BYDChargingGateway\\BYDChargingGateway\\BYDChargingGateway.csproj",
+              "RelativeDocumentMoniker": "BYDChargingGateway\\BYDChargingGateway.csproj",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\BYDChargingGateway\\BYDChargingGateway\\BYDChargingGateway.csproj",
+              "RelativeToolTip": "BYDChargingGateway\\BYDChargingGateway.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-12T17:59:01.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\BYDChargingGateway\\BYDChargingGateway\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "BYDChargingGateway\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\BYDChargingGateway\\BYDChargingGateway\\Properties\\launchSettings.json",
+              "RelativeToolTip": "BYDChargingGateway\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-12T17:40:41.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\BYDChargingGateway\\BYDChargingGateway\\appsettings.json",
+              "RelativeDocumentMoniker": "BYDChargingGateway\\appsettings.json",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\BYDChargingGateway\\BYDChargingGateway\\appsettings.json",
+              "RelativeToolTip": "BYDChargingGateway\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-12T17:40:36.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\BYDChargingGateway\\BYDChargingGateway\\Program.cs",
+              "RelativeDocumentMoniker": "BYDChargingGateway\\Program.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\BYDChargingGateway\\BYDChargingGateway\\Program.cs",
+              "RelativeToolTip": "BYDChargingGateway\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T17:37:32.112Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
